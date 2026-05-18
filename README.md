@@ -1,6 +1,8 @@
 # free-rembg-desktop
 RemBG Desktop Application - useful for batch processing and cross-platform GUI
 
+https://www.rembg.com/en
+
 ## About the App
 
 RemBG Desktop is a powerful application designed for efficient bulk background removal from images. Leveraging advanced AI technology, it enables users to process large volumes of images simultaneously, significantly reducing the time and effort required for background editing tasks. Perfect for professionals in photography, e-commerce, and marketing who need to handle numerous images consistently.
