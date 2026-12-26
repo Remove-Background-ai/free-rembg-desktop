@@ -1,77 +1,88 @@
-# free-rembg-desktop
-RemBG Desktop Application - useful for batch processing and cross-platform GUI
+<div align="center">
 
-https://www.rembg.com/en
+# RemBG Desktop
 
-## About the App
+**Comprehensive image background removal tool with shadow and editing at scale**
 
-RemBG Desktop is a powerful application designed for efficient bulk background removal from images. Leveraging advanced AI technology, it enables users to process large volumes of images simultaneously, significantly reducing the time and effort required for background editing tasks. Perfect for professionals in photography, e-commerce, and marketing who need to handle numerous images consistently.
+[**Download for Windows**](https://github.com/Remove-Background-ai/free-rembg-desktop/releases/download/v2.0.3/RemBG.Desktop.Setup.2.0.3.exe) · [macOS](#download) · [Linux](#download) · [rembg.com](https://www.rembg.com/en)
 
-![RemBG Desktop Application](images/app-home-page.png)
+<img src="images/hero.webp" alt="RemBG Desktop: whole folders in, studio shots out" width="900">
 
-### Key Features
-- **Bulk Processing**: Remove backgrounds from multiple images at once, streamlining workflows for projects involving numerous photos
-- **High-Quality Output**: Delivers precise and clean background removal, preserving fine details for professional-grade results
-- **User-Friendly Interface**: Designed for accessibility, allowing users of all skill levels to navigate and utilize the application with ease
-- **Cross-Platform Support**: Available for Windows, macOS, and Linux, ensuring compatibility across various operating systems
-- **Customizable Settings**: Offers options to adjust processing parameters to meet specific project requirements
-- **Drag-and-Drop**: Simple interface for uploading multiple images quickly
+</div>
 
-## Downloads
+## Same photo, new background
 
-### Version 1.1.0
+<img src="images/results.webp" alt="Six photos, each half original and half with its background removed and replaced by a color" width="900">
 
-#### Linux
-- **AppImage (x86_64)**: [RemBG.Desktop-1.1.0.AppImage](https://github.com/Remove-Background-ai/free-rembg-desktop/releases/download/v1.1.0/RemBG.Desktop-1.1.0.AppImage) (109 MB)
-  - SHA256: `237b6d802c800eb73c5eb10ac4a34b550e9cee6c3240f70d85add06c4895a6a0`
-- **AppImage (ARM64)**: [RemBG.Desktop-1.1.0-arm64.AppImage](https://github.com/Remove-Background-ai/free-rembg-desktop/releases/download/v1.1.0/RemBG.Desktop-1.1.0-arm64.AppImage) (109 MB)
-  - SHA256: `edfef0c286a313c5590701f3212e9b3cb016e9fa4e34b2630df36cf366c56d4d`
+## Studio shadows, from any side
 
-#### macOS
-- **Intel Mac**: [RemBG.Desktop-1.1.0.dmg](https://github.com/Remove-Background-ai/free-rembg-desktop/releases/download/v1.1.0/RemBG.Desktop-1.1.0.dmg) (106 MB)
-  - SHA256: `c3d7a04b547f89df851c6dd7af42f9370c0f4355b87ea70eda7e10b3650e8864`
-- **Apple Silicon (M1/M2/M3)**: [RemBG.Desktop-1.1.0-arm64.dmg](https://github.com/Remove-Background-ai/free-rembg-desktop/releases/download/v1.1.0/RemBG.Desktop-1.1.0-arm64.dmg) (100 MB)
-  - SHA256: `21078c9315cf02b2081a363747963aa207f679000a4fa308906b6892e8a03ebf`
+Drag the sun around your product and its shadow follows.
 
-#### Windows
-- **Installer**: [RemBG.Desktop.Setup.1.1.0.exe](https://github.com/Remove-Background-ai/free-rembg-desktop/releases/download/v1.1.0/RemBG.Desktop.Setup.1.1.0.exe) (79.7 MB)
-  - SHA256: `e262329ca7e997d13efce7ebe9268919b355d8894aed19cb7be577eab8450e08`
+<img src="images/shadows.webp" alt="A sneaker, headphones, a handbag, an armchair, a car and a tennis ball, each with a shadow from a different light" width="900">
 
-#### Source Code
-- **ZIP**: [Source code (zip)](https://github.com/Remove-Background-ai/free-rembg-desktop/archive/refs/tags/v1.1.0.zip)
-- **TAR.GZ**: [Source code (tar.gz)](https://github.com/Remove-Background-ai/free-rembg-desktop/archive/refs/tags/v1.1.0.tar.gz)
+## What it does
 
-### Installation Instructions
+- **Whole folders at once.** Drop in tens of thousands of images. Subfolders keep their structure.
+- **Shadows that look real.** For cars only or for everything, with your own light: direction, height, softness, opacity.
+- **Edits every image the same way.** Background color, resize, rotation, or just the matte.
+- **Shows it first.** Try your settings live on 67 sample products before you start.
+- **Careful with your files.** Originals are never overwritten. Stop a batch and resume it without redoing finished images.
+- **Your formats.** JPG, PNG, GIF, WebP, BMP, TIFF and SVG in. WebP, PNG, JPEG or BMP out.
 
-#### Linux (AppImage)
-1. Download the appropriate AppImage for your architecture
-2. Make it executable: `chmod +x RemBG.Desktop-1.1.0.AppImage`
-3. Run: `./RemBG.Desktop-1.1.0.AppImage`
+## A look inside
 
-#### macOS (DMG)
-1. Download the appropriate DMG for your Mac (Intel or Apple Silicon)
-2. Open the DMG file
-3. Drag the application to your Applications folder
-4. Launch from Applications or Spotlight
+**Options, with a live preview**
 
-#### Windows (EXE)
-1. Download the installer
-2. Run the `.exe` file as administrator
-3. Follow the installation wizard
-4. Launch from Start Menu or Desktop shortcut
+<img src="images/screen-options.webp" alt="Options: background, shadow, light, size, output format and file names around a live preview" width="900">
 
-### Verifying Downloads
+| Drop your images | Watch the batch run |
+|---|---|
+| <img src="images/screen-home.webp" alt="Start screen"> | <img src="images/screen-batch.webp" alt="A batch running, 6 of 10 images done"> |
+| **Pick a sample to preview** | **Add your API key** |
+| <img src="images/screen-samples.webp" alt="Sample picker with 67 products"> | <img src="images/screen-api-key.webp" alt="API key window"> |
 
-To verify the integrity of your download, compare the SHA256 checksum:
+## Get started
 
-**Linux/macOS:**
-```bash
-shasum -a 256 /path/to/downloaded/file
+1. Install the app from the [downloads](#download) below.
+2. Get your free API key at [rembg.com](https://www.rembg.com/en/api-usage) and paste it in behind the lock icon.
+3. Drop in a folder, choose your look under **Options**, and press **Batch Remove BG**.
+
+Images are sent to the rembg.com API for processing, so you need an internet connection.
+
+## Download
+
+**Version 2.0.3** · [all releases](https://github.com/Remove-Background-ai/free-rembg-desktop/releases)
+
+| System | File | Size |
+|---|---|---|
+| Windows | [RemBG.Desktop.Setup.2.0.3.exe](https://github.com/Remove-Background-ai/free-rembg-desktop/releases/download/v2.0.3/RemBG.Desktop.Setup.2.0.3.exe) | 131 MB |
+| macOS, Apple silicon | [RemBG.Desktop-2.0.3-arm64.dmg](https://github.com/Remove-Background-ai/free-rembg-desktop/releases/download/v2.0.3/RemBG.Desktop-2.0.3-arm64.dmg) | 137 MB |
+| macOS, Intel | [RemBG.Desktop-2.0.3.dmg](https://github.com/Remove-Background-ai/free-rembg-desktop/releases/download/v2.0.3/RemBG.Desktop-2.0.3.dmg) | 145 MB |
+| Linux, x86_64 | [RemBG.Desktop-2.0.3.AppImage](https://github.com/Remove-Background-ai/free-rembg-desktop/releases/download/v2.0.3/RemBG.Desktop-2.0.3.AppImage) | 151 MB |
+| Linux, ARM64 | [RemBG.Desktop-2.0.3-arm64.AppImage](https://github.com/Remove-Background-ai/free-rembg-desktop/releases/download/v2.0.3/RemBG.Desktop-2.0.3-arm64.AppImage) | 152 MB |
+
+On Linux, make the file executable first: `chmod +x RemBG.Desktop-2.0.3.AppImage`
+
+<details>
+<summary><b>SHA-256 checksums</b></summary>
+
+```text
+3980d1c743d559d981dc33f31044316b45475a11b69b77bf7a8033fb61178a52  RemBG.Desktop.Setup.2.0.3.exe
+2afe7e86fd70872775380125f24a083fa8b58995a9520399101740aa64a4165c  RemBG.Desktop-2.0.3-arm64.dmg
+928ea88eb3315e2e02bcb998e5de3f50ecd5dc4fda68602f617e3a5cf91f4149  RemBG.Desktop-2.0.3.dmg
+6eaebaf0b25b5a6e7aa27f9936df8aef57c3276d0ad9283a6eff89e4b2753631  RemBG.Desktop-2.0.3.AppImage
+c9e907a0519c45f818aa2def1c0c8405cc6c0b487b7639a1f12580fe5fb3d2e7  RemBG.Desktop-2.0.3-arm64.AppImage
 ```
 
-**Windows (PowerShell):**
+Compare them with your download:
+
 ```powershell
-Get-FileHash -Path "C:\path\to\downloaded\file" -Algorithm SHA256
+Get-FileHash .\RemBG.Desktop.Setup.2.0.3.exe      # Windows
 ```
 
-The output should match the SHA256 checksum listed above for your platform.
+```bash
+shasum -a 256 RemBG.Desktop-2.0.3.dmg             # macOS
+sha256sum RemBG.Desktop-2.0.3.AppImage            # Linux
+```
+
+</details>
